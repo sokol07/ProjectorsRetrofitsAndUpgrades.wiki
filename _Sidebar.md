@@ -1,1 +1,1 @@
-test sidebar
+ToDo: better navigation
