@@ -1,4 +1,4 @@
-* Light source and voltage selection
+[[url]]* Light source and voltage selection
 The first milestone in the whole project was selecting a suitable light source to replace outdated, large bulbs. Modern, halogen light sources was a natural choice: they are smaller, produce more light (a smaller filament piece is producing the same brightness, however at a cost of slightly higher working temperature), cheaper and have far superior lifespan. Most of the halogen bulbs work using DC, not AC power.  
 After considering what light bulbs are available, their prices, size and output power a decision was made to select Osram HLX series light bulbs, especially:  
 - OSRAM HLX 64638 – 24VDC, 100W, 2900lm, 300hrs
@@ -28,9 +28,6 @@ In most of the previous conversions OSRAM HLX 64642 was used. In our experience 
 However, there is one drawback of the conversion which has to be acknowledged: the modern light bulbs have far smaller emitting piece (filament). In most cases the difference is unnoticeable but, in some applications, it may be visible that blurring the image from the projector will have different character (will be less “fluent”, sharper) than using a traditional light bulb. Also, the bulb has to be positioned in the projector optics (optical axis of the lens and mirror) more precisely.
 
 * Incandescent bulb specifics and mitigation of issues
-
-<img width="500" height="313" alt="image" src="https://github.com/user-attachments/assets/befd542b-69f8-4300-a620-ca707108b850" />
-
 * General guidelines of projector modification
 ** Disassembly of original electrical installations
 ** Designing and fitting a new bulb mount, bulb position adjustment
