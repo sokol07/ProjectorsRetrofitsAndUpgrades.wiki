@@ -10,9 +10,9 @@ The modifications described below were developed using Pentacon Filius 4 project
 
 The intention of this manual is to present already made modifications as a guideline and a starting point for all enthusiasts who want to replicate developed upgrade.
 
-## Important safety notice!  
-### The operations described in this manual require working with 230VAC voltage as well as DC currents up to 15A. DO NOT PROCEED with any works without understanding the basic principles of electrics physics, electrical installations, safety precautions and limitations.  
-### ERRORS DURING ELECTRICAL WORKS CAN CAUSE ELECTRIC SHOCK, WHICH CAN RESULTS IN HARM AND DEATH. IMPROPER ELECTRICAL INSTALLATION CAN CAUSE DEVICE FAILURE, DAMAGE AND FIRE.  
+**Important safety notice!**  
+**The operations described in this manual require working with 230VAC voltage as well as DC currents up to 15A. DO NOT PROCEED with any works without understanding the basic principles of electrics physics, electrical installations, safety precautions and limitations.**  
+**ERRORS DURING ELECTRICAL WORKS CAN CAUSE ELECTRIC SHOCK, WHICH CAN RESULTS IN HARM AND DEATH. IMPROPER ELECTRICAL INSTALLATION CAN CAUSE DEVICE FAILURE, DAMAGE AND FIRE.**  
 
 
 
