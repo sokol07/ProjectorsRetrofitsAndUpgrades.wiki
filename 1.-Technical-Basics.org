@@ -19,7 +19,7 @@ All of the bulbs mentioned use the G6.35 mount. They all use 24V DC power supply
 |---+---+----+----|
 |Life expectancy [hrs]|25|300|300|
 
-As you can see in the table – a 150W traditional bulb can be successfully replaced with a 100W halogen bulb: the new halogen bulb not only has two times higher light output but also over 10 times longer lifespan!
+As you can see in the table – a 150W traditional bulb can be successfully replaced with a 100W halogen bulb: the new halogen bulb not only has slightly higher light output but also over 10 times longer lifespan!
 
 The price of the OSRAM HLX light bulbs is a fraction of the current prices of the BA15s bulbs – for most models the prices are in the USD 10-15 per one bulb.
 
