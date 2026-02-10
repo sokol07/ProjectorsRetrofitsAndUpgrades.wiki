@@ -1,0 +1,41 @@
+* Light source and voltage selection
+The first milestone in the whole project was selecting a suitable light source to replace outdated, large bulbs. Modern, halogen light sources was a natural choice: they are smaller, produce more light (a smaller filament piece is producing the same brightness, however at a cost of slightly higher working temperature), cheaper and have far superior lifespan. Most of the halogen bulbs work using DC, not AC power.  
+After considering what light bulbs are available, their prices, size and output power a decision was made to select Osram HLX series light bulbs, especially:  
+- OSRAM HLX 64638 – 24VDC, 100W, 2900lm, 300hrs
+- OSRAM HLX 64640 – 24VDC, 150W, 6000lm, 50hrs
+- OSRAM HLX 64641 – 24VDC, 150W, 2700lm, 200hrs
+- OSRAM HLX 64642 – 24VDC, 150W, 5000lm, 300hrs (optimal 150W model)
+- OSRAM HLX 64657 – 24VDC, 250W, 9000lm, 300hrs (super bright!)
+All of the bulbs mentioned use the G6.35 mount. They all use 24V DC power supply but they have different power ratings, as mentioned in the list above.  It is not recommended to use higher power light bulbs than the ones originally used so a 150W 220VAC traditional bulb should be replaced with maximum of 150W 24VDC bulb. As it was mentioned before, the same power rated halogen bulb will produce more output (will shine more brightly) than a traditional bulb. Please see the table below for a comparison:  
+|Bulb symbol|DN-60865|OSRAM HLX 64642|OSRAM HLX 64638|
+|---+---+----+----|
+|Voltage|230VAC|24VDC|24VDC|
+|---+---+----+----|
+|Power|150W|150W|100W|
+|---+---+----+----|
+|Mount|BA15s|G6.35|G6.35|
+|---+---+----+----|
+|Output [lm]|2500|5000|2900|
+|---+---+----+----|
+|Life expectancy [hrs]|25|300|300|
+
+As you can see in the table – a 150W traditional bulb can be successfully replaced with a 100W halogen bulb: the new halogen bulb not only has two times higher light output but also over 10 times longer lifespan!
+
+The price of the OSRAM HLX light bulbs is a fraction of the current prices of the BA15s bulbs – for most models the prices are in the USD 10-15 per one bulb.
+
+In most of the previous conversions OSRAM HLX 64642 was used. In our experience this bulbs produce enough power to replace old 250W bulbs and produce amount of heat which allows to install them in passively cooled projectors like Prado 150. Also, usually they are available easier than 100W models.
+
+However, there is one drawback of the conversion which has to be acknowledged: the modern light bulbs have far smaller emitting piece (filament). In most cases the difference is unnoticeable but, in some applications, it may be visible that blurring the image from the projector will have different character (will be less “fluent”, sharper) than using a traditional light bulb. Also, the bulb has to be positioned in the projector optics (optical axis of the lens and mirror) more precisely.
+
+* Incandescent bulb specifics and mitigation of issues
+* General guidelines of projector modification
+** Disassembly of original electrical installations
+** Designing and fitting a new bulb mount, bulb position adjustment
+** Electrical connections
+** Further electrical modules
+*** Power supply
+*** Dimmer
+*** Connectors
+*** Switches
+** Optional feature: active cooling
+** Sample schematic
