@@ -28,6 +28,9 @@ In most of the previous conversions OSRAM HLX 64642 was used. In our experience 
 However, there is one drawback of the conversion which has to be acknowledged: the modern light bulbs have far smaller emitting piece (filament). In most cases the difference is unnoticeable but, in some applications, it may be visible that blurring the image from the projector will have different character (will be less “fluent”, sharper) than using a traditional light bulb. Also, the bulb has to be positioned in the projector optics (optical axis of the lens and mirror) more precisely.
 
 * Incandescent bulb specifics and mitigation of issues
+
+<img width="500" height="313" alt="image" src="https://github.com/user-attachments/assets/befd542b-69f8-4300-a620-ca707108b850" />
+
 * General guidelines of projector modification
 ** Disassembly of original electrical installations
 ** Designing and fitting a new bulb mount, bulb position adjustment
