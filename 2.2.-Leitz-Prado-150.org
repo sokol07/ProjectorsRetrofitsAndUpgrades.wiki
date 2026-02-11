@@ -1,0 +1,25 @@
+All the original electrics (1st photo) are removed from this projector. The ceramic bulb holder is installed so that it rests on an edge inside the cylindrical part of the body cast (2nd photo – marked by the arrow). It is necessary to have the screw and the washers precisely like in the drawing below. From the bottom there is a plate made of perforated aluminum sheet (2mm thick, RV 3-5 type). It is the easiest to take a piece of perforated sheet of this type, cut the overall size and place it against the original holes in the projector body to see which holes need to be adjusted (like in the 3rd drawing): two neighboring holes need to be joined to make space for the long screws of the ceramic bulb holder coming from top. The perforated sheet is held to the projector frame using the threaded holes where original bulb mount was installed (marked by arrows in 1st photo). Some M2.5x8 screws are necessary for that.
+
+The bulb filament should be 46-46.5mm from the inner surface of the projector.
+
+The bulb power wires should have length of about 75mm – this length lets you connect them easily and without having too much loose wire inside the projector.
+
+Optimal light bulb power is 100W or 150W.
+
+[[/images/prado150_draw1.png]]
+
+[[/images/prado150_draw2.png]]
+
+[[/images/prado150_1.png]]
+
+[[/images/prado150_2.png]]
+
+[[/images/prado150_3.png]]
+
+[[/images/prado150_4.png]]
+
+[[/images/prado150_5.png]]
+
+[[/images/prado150_6.png]]
+
+[[/images/prado150_8.png]]
