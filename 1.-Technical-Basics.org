@@ -74,6 +74,7 @@ The bulb has to be precisely positioned in the optical center of the spherical m
 
 ** Electrical connections
 In general, I assume that 250W bulb is a maximum power that can be installed in the modernized projector (even though personally, I suggest using 150W bulbs). This means all electrical connections (inside and outside of the projector) should be made using wires no thinner than 1.5mm2. Moreover, the internal connection (from the external wire to the ceramic bulb mount) should be made using wires in silicone insulation. It is best to use ceramic (porcelain) connectors similar to this one:
+
 [[/images/ceramic_connector.png]]
 
 It is not recommended to use ferules inside the bulb ceramic mount. It is better to use a soldering iron to tin the wires (cover the exposed ends of the wires with soldering tin and make sure that the holding screws are placed against this tinned part of the wire).
