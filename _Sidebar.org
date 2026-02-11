@@ -1,10 +1,5 @@
-#+BEGIN_QUOTE
-[[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/1.-Technical-Basics][Technical Basics]]
-
-[[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/2.-Mechanical-implementation-examples][Implementation examples]]
-#+BEGIN_QUOTE
-[[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/2.1-Pentacon-Filius-4][Pentacon Filius 4]]
-#+END_QUOTE
-
-#+END_QUOTE
-
+** [[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki][Introduction]]
+** [[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/1.-Technical-Basics][Technical Basics]]
+** [[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/2.-Mechanical-implementation-examples][Implementation examples]]
+*** [[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/2.1-Pentacon-Filius-4][Pentacon Filius 4]]
+*** [[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/2.2.-Leitz-Prado-150][Leitz Prado 150]]
