@@ -1,0 +1,11 @@
+The ceramic bulb mount was installed to the brackets left after deinstallation of the original bulb holder – they can be seen in the second photo – black tabs under the silver plate. The silver plate is a 40mm x 15mm piece of perforated aluminum sheet (2mm thick, RV 3-5 type). The height of the bulb holder is adjusted by washers under the plate. Only the bulb holder and electronic installation was replaced, all the other parts of the projector remained unchanged.
+
+The holes in the bottom plate of the projector can be used to install additional cooling. In the photos, a Sunon MF50152V2 fan was used.
+
+Optimal light bulb power is 100W or 150W.
+
+Please note that in the photos a different bulb holder was installed – the unit in the photos was a prototype. In later units it was replaced with a holder presented in previous chapter. After this change it is easier to use a perforated aluminum sheet.
+
+Unfortunately, I do not have a measurement of the bulb filament height. It should be evaluated after installation and corrected by washers if the bulb is too low or too high. The left/right adjustment of the bulb works using original regulating screw.
+
+[[/images/Filius1.jpg]]
