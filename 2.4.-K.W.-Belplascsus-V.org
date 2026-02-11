@@ -4,25 +4,25 @@ It was decided to use a separate power line for each bulb to reduce load on sing
 
 The bulb power wires should be about 290mm and 340mm long.
 
-[[/images/belplascus_draw1.png]]
+[[/images/belplascus_draw1_small.jpg]]
 
-[[/images/belplascus_draw2.png]]
+[[/images/belplascus_draw2_small.jpg]]
 
-[[/images/belplascus_draw3.png]]
+[[/images/belplascus_draw3_small.jpg]]
 
-[[/images/belplascus_draw4.png]]
+[[/images/belplascus_draw4_small.jpg]]
 
-[[/images/belplascus_1.jpg]]
+[[/images/belplascus_1_small.jpg]]
 
-[[/images/belplascus_2.jpg]]
+[[/images/belplascus_2_small.jpg]]
 
 [[/images/belplascus_3.jpg]]
 
 [[/images/belplascus_4.jpg]]
 
-[[/images/belplascus_5.jpg]]
+[[/images/belplascus_5_small.jpg]]
 
-[[/images/belplascus_6.jpg]]
+[[/images/belplascus_6_small.jpg]]
 
 [[/images/belplascus_7.jpg]]
 
