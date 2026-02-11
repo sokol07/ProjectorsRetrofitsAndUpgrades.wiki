@@ -1,6 +1,7 @@
 To make the modification, the bulb plate should be removed from the projector. Next, the original electrical connector and bulb holder are removed. A new M5 nut must be used for the mirror bar screw. The holes left after disassembling the electrical connector are used to install the new bulb holder as presented in the images.
 
 The whole construction is presented in the drawings and photos below. The angled brackets can be sourced in DIY/home improvement stores:
+
 [[/images/angled_bracket.png]]
 
 The brackets used in my conversions had dimensions of 25x25x10mm. If different size brackets (with different positioning of holes) are used the bulb position has to be adjusted using washers. I do not give any precise measurement of the bulb filament height as there are differences in Prado 250 units manufacturing and there are no good datum points for measurements. The correctness of the bulb installation should be evaluated by looking at the filament reflection as described in the previous chapter.
