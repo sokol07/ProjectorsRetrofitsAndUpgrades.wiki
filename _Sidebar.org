@@ -3,3 +3,4 @@
 ** [[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/2.-Mechanical-implementation-examples][Implementation examples]]
 *** [[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/2.1-Pentacon-Filius-4][Pentacon Filius 4]]
 *** [[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/2.2.-Leitz-Prado-150][Leitz Prado 150]]
+*** [[https://github.com/sokol07/ProjectorsRetrofitsAndUpgrades/wiki/2.2.-Leitz-Prado-150][Leitz Prado 150]]
