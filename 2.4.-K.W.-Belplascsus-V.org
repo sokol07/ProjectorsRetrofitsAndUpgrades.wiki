@@ -1,0 +1,29 @@
+The modification of this projector is similar to other ones. The first step is to remove all original electric installation. The new ceramic bulb holders are installed in the place of original holders. This is why special adapters made of steel pipes must be made – according to drawings. The diameter of the steel wire can be too small to be correctly locked in the original locking piece. Some aluminum sticky tape (used in thermal and ventilation installations so it can be found in shops near fireplaces or ventilation ducts) placed on the round mounting bracket solve this issue. This can be seen in one of the photos below (with bulb holders removed).
+
+It was decided to use a separate power line for each bulb to reduce load on single set of wires and connectors. Also, this allows to control each of the bulbs separately.
+
+The bulb power wires should be about 290mm and 340mm long.
+
+[[/images/belplascus_draw1.png]]
+
+[[/images/belplascus_draw2.png]]
+
+[[/images/belplascus_draw3.png]]
+
+[[/images/belplascus_draw4.png]]
+
+[[/images/belplascus_1.jpg]]
+
+[[/images/belplascus_2.jpg]]
+
+[[/images/belplascus_3.jpg]]
+
+[[/images/belplascus_4.jpg]]
+
+[[/images/belplascus_5.jpg]]
+
+[[/images/belplascus_6.jpg]]
+
+[[/images/belplascus_7.jpg]]
+
+[[/images/belplascus_8.jpg]]
