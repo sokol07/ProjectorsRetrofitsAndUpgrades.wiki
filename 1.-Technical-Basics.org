@@ -64,7 +64,7 @@ All mechanical installations used M3 screws with various types of washers (stand
 
 The light bulbs were installed using a ceramic G6.35 light bulb holders, 32mm high:
 
-[[/images/ceramic_holder.png]]
+[[/images/ceramic_holder_small.jpg]]
 
 These ceramic holders can be found online in many stores, but they are available the cheapest from China on websites like Aliexpress (for example, please see link [[https://pl.aliexpress.com/item/4000391829889.html][(2)]]). Usually there are two heights available. In the described application the higher variant was used.
 
