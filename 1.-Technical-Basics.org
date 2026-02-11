@@ -109,7 +109,7 @@ When connecting the cooling fan it is important to keep in mind that is should n
 
 ** Sample schematic
 In the image below you can find a simplified electric schematic of a converted projector. Please keep in mind that not every schematic will be exactly the same – details are explained below the schematic.
-
+[[/images/sample_schematic.png]]
 
 The schematic above is suitable in a configuration with a dimmer modifying the negative (blue, -24DC, V-) line. In such configuration the cooling fan is connected to the same +24 (red) line as the light bulb but it needs a separate negative (-24, black) line. If your dimmer works modifying the positive (red, +24) line the cooling fan should have a separate positive (+24) line added but it can use the same negative (-24) line as the light bulb.
 In this schematic the it is assumed that the cooling fan works at 24V DC. If a different cooling fan is chosen (see the example with Prado 250 below) it is necessary to add a DC/DC voltage converter.
