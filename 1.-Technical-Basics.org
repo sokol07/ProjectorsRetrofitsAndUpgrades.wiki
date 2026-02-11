@@ -95,6 +95,7 @@ Due to the high currents present in the device it is recommended to use high qua
 If you want to keep your projectors compatible with connections proposed by me please the schematic for Amass MT-60F female connector attached to the projector:
 
 [[/images/amass_connector.png]]
+
 Pins description: 1: bulb ground, 2: cooling fan ground, 3: +24V DC (supply for bulb and fan)
 
 *** Switches
