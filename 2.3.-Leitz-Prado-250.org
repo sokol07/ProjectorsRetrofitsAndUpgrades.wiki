@@ -1,0 +1,33 @@
+To make the modification, the bulb plate should be removed from the projector. Next, the original electrical connector and bulb holder are removed. A new M5 nut must be used for the mirror bar screw. The holes left after disassembling the electrical connector are used to install the new bulb holder as presented in the images.
+
+The whole construction is presented in the drawings and photos below. The angled brackets can be sourced in DIY/home improvement stores:
+[[/images/angled_bracket.png]]
+
+The brackets used in my conversions had dimensions of 25x25x10mm. If different size brackets (with different positioning of holes) are used the bulb position has to be adjusted using washers. I do not give any precise measurement of the bulb filament height as there are differences in Prado 250 units manufacturing and there are no good datum points for measurements. The correctness of the bulb installation should be evaluated by looking at the filament reflection as described in the previous chapter.
+
+The „distance piece” can be made from perforated aluminum sheet (2mm thick, RV 3-5 type) cut to necessary size. Installing the M3x20 screws can be a little tricky: the should be placed in their holes before attaching distance pieces to the angled brackets.
+
+The bulb power wires should have 350mm length. With this length the whole plate with bulb and mirror can be removed from the projector for easier bulb changing. The wires should go to the back of the plate using original wires hole. When the plate is reinstalled the wires should be placed behind the plate, especially if there is a cooling fan installed.
+
+The cooling fan presented in the photos is Sunon HA92251V4-1000U. It is a very efficient and quit model which has been chosen as the most suitable for this application. This fan has a 12V DC voltage, therefore it is necessary too add a DC/DC power converter, for example POLOLU-2846. To protect the DC/DC converter it is best to add a 47uF 50V electrolytic capacitor on the 24V DC side of the converter. If it is requested by the user an additional switch to enable/disable the cooling fan can be installed, as shown in the photos.
+
+[[/images/prado250_draw1.png]]
+
+[[/images/prado250_draw2.png]]
+
+[[/images/prado250_draw3.png]]
+
+[[/images/prado250_1.jpg]]
+
+[[/images/prado250_2.jpg]]
+
+[[/images/prado250_3.jpg]]
+
+[[/images/prado250_4.jpg]]
+
+[[/images/prado250_5.jpg]]
+
+[[/images/prado250_6.jpg]]
+
+[[/images/prado250_8.jpg]]
+
