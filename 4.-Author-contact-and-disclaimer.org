@@ -1,0 +1,5 @@
+All the schematics presented in this manual can be treated only as tips for your own work. Differences in projectors’ construction and available materials can make it impossible to recreate my design exactly. Therefore, every modernized projector design should be adjust to real dimensions and equipment.
+
+The drawings and photos in this manual were created only as my “quick notes” – their quality isn’t optimal. If any of the schematics or photos isn't clear to you - please open an issue or a discussion in the repository - I'll do my best to help you!
+
+Feel free to contact me about anything related to this project: you can use discussions module in the repo, write a DM to me or use a contact form on [[https://tsokolowski.pl/en/][my website]].
