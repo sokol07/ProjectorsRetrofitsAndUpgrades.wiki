@@ -1,0 +1,78 @@
+** Projector
+
+The conversion of Diaprex B11 is pretty straightforward – this projector is originally meant to work using G6.35 24VDC bulbs so the mechanics of the projector are already suitable for the conversion. The only thing that needs to be changed is the electrical part as originally the projector was supplied with 230V AC and fitted with transformer. The conversion had two main objectives: to adjust the projector for 24VDC supply and to convert the rotokolor attachment by replacing the original DC motor and gears system with a microcontroller and stepper motor. All necessary new mechanical parts were prepared by 3D printing.
+
+The first step is to disassembly both covers (front and rear) from the projector (the front cover can be removed by prying two tabs in the front of the projector, under the decorative faceplate – be careful not to damage the faceplate), remove all electrical wirings, transformer, cooling fan, voltage rectifier. The ceramic connector for the wires can be reused. The new power cord goes through the original hole. The silicone wires going to the light bulb should be replaced as the original ones can be in bad shape.
+The original buttons (Unitra “Izostat” buttons) can be reused as switched for enabling the new cooling fan and Rotokolor attachment, as in the schematic below.
+The whole optical path, lenses and whole light bulb positioning mechanics remain unchanged.
+
+The new cooling fan is installed onto the original fan duct. The two screws protruding from the duct (which held original fan) should be removed – this can be done only by cutting them using a hair saw. Please note – the duct material is quite hard and produce a lot of dust when cut, especially using power tools! Next step is adding new holes for the new cooling fan screws. Adjust their positions accordingly to the new cooling fan sizing. If you are fitting the Rotokolor attachment add an 8mm hole in the front part of the fan duct – this hole is meant for the 10x0.25 wire of the attachment. The 24/12 DC/DC power supply converter should be placed next to the new cooling fan.
+
+The 24/5 DC/DC power supply converter and Arduino Nano microcontroller can be fitted in the front part of the projector. The power supply is placed where the original rectifier was placed (under the lens tube), Arduino should be placed where the transformer was originally mounted. The easiest way to fit an Arduino Nano onto the floor of the projector is to use a 3D printed mounting plate and an ark screw connector breakout board. 
+
+The Rotokolor attachment goes from the Arduino to the cooling fan duct and there, the wire should be ended using a Molex Microfit 3.0 connector with 2x5 pin layout.
+The electrical schematics of the device can be found below. The .stl files for 3D printing can be found on the project’s github.
+
+Following parts were used for the conversion (parts for both projector and rotokolor attachment):
+- Sunon MF60251V3-1000U-A99 cooling fan
+- Polulu 5437 and 2107 DCDC converters
+- Original Unitra “Izostat” switches
+- Arduino Nano (clone) with ark connectors breakout board
+- Unitra Telpod 73mm linear potentiometer (original in the rotokolor attachment)
+- Rotating potentiometer, characteristics A, 10k Ohm
+- 3-position switch, MTS-103
+- 28BYJ-48 Stepper with driver (Darlington)
+- Molex 43020-1000 and 43025-1000 connector
+
+In the table below you can find the layout of the wires:
+|Molex pin number|Wire color|Function|Arduino pin|
+|---+---+-----+----|
+|1|Black|GND|n.a.|
+|2|Brown|+5V|n.a.|
+|3|Red|Stepper in 1|D2|
+|4|Pink|Stepper in 2|D3|
+|5|Yellow|Stepper in 3|D4|
+|6|Green|Stepper in 4|D5|
+|7|Blue|Speed % potentiometer|A0|
+|8|Violet|Max speed potentiometer|A1|
+|9|Gray|Direction right|D6|
+|10|White|Direction left|D7|
+
+** Rotokolor attachment
+
+All original parts of the rotokolor attachment should be removed. Only the case and sliding potentiometer will be reused in the project. All other parts are replaced using 3D printed parts. It is recommended to use PET-G plastic due to the its higher temperature stability.
+
+Before installation of the new mechanical parts all the wires should be cut to desired length and soldered according to the schematic below.
+
+There are 3 holes to be made in the original cover: for the new wire (10x0.25, wire can be fed through an 8mm hole made close to the case edge , the wire can be secured in the hole using a 3D printed fitting), for the potentiometer and direction switch (please adjust the holes to the elements you have).
+
+It is best to use a 10-20mm long spring as the wheel tensioner. The driving wheel should be fitted with a silicone oring as a “tire”, the oring should have 3mm thickness and about 29mm inner diameter.
+
+Please be careful when reusing and refitting the original Unitra Telpod linear potentiometer – its pins are fragile and can be easily broken off the internal board if they are exposed to too much tension.
+
+Both potentiometers (linear and rotating) should have linear (A) characteristics and resistance of 1k-10k Ohm.
+
+If the rotokolor attachment doesn’t fit the projector tightly enough – the small tabs along mounting rails can be gently bent outwards to make the fit tighter.
+
+The 10x0.25 wire should be long enough only to reach the projector cooling fan duct – about 15cm.
+
+Please note the position and mounting of the stepper motor driver board. The “pedestal” of the board needs to be installed at a certain angle and the driver board should be oriented with the LEDs up. The LEDs should be wrapped using heat shrink tubes to reduce amount of light.
+
+Please look at the photos below to see how the parts are fitted together.
+The program for the microcontroller can be found, along with the .stl files for the 3D printing, on the project’s github repository.
+
+** Use manual
+
+The Rotokolor attachment after conversion has following controls:
+
+The rpm of the stepper is calculated based on two potentiometers:
+[maximum speed from the knob] * [speed % from the slider]
+
+For example:
+
+If we set 60 rpm on the maximum speed knob – placing the slider in the middle results in 30rpm speed.
+
+If we set 30 rpm on the maximum speed knob – placing the slider in the middle results in 15 rpm speed.
+
+Setting the maximum speed knob in the rightmost position it will be possible to achieve the highest speed but it will be adjusted with lowest precision (the slider movement will change the speed value in a very wide range). Setting the maximum speed knob in the leftmost position will result in the lowest speed but the slider will be adjusting it very precisely.
+
