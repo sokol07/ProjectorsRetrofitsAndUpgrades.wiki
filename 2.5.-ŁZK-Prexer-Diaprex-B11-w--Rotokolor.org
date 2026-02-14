@@ -118,6 +118,7 @@ The Rotokolor attachment after conversion has following controls:
 [[/images/diaprex_draw3.png]]
 
 The rpm of the stepper is calculated based on two potentiometers:
+
 [maximum speed from the knob] * [speed % from the slider]
 
 For example:
