@@ -38,6 +38,36 @@ In the table below you can find the layout of the wires:
 |9|Gray|Direction right|D6|
 |10|White|Direction left|D7|
 
+[[/images/diaprex_draw1.png]]
+
+[[/images/diaprex_b11_1.jpg]]
+
+[[/images/diaprex_b11_2.jpg]]
+
+[[/images/diaprex_b11_3.jpg]]
+
+[[/images/diaprex_b11_4.jpg]]
+
+[[/images/diaprex_b11_5.jpg]]
+
+[[/images/diaprex_b11_6.jpg]]
+
+[[/images/diaprex_b11_7.jpg]]
+
+[[/images/diaprex_b11_8.jpg]]
+
+[[/images/diaprex_b11_9.jpg]]
+
+[[/images/diaprex_b11_10.jpg]]
+
+[[/images/diaprex_b11_11.jpg]]
+
+[[/images/diaprex_b11_12.jpg]]
+
+[[/images/diaprex_b11_13.jpg]]
+
+[[/images/diaprex_b11_14.jpg]]
+
 ** Rotokolor attachment
 
 All original parts of the rotokolor attachment should be removed. Only the case and sliding potentiometer will be reused in the project. All other parts are replaced using 3D printed parts. It is recommended to use PET-G plastic due to the its higher temperature stability.
@@ -61,9 +91,31 @@ Please note the position and mounting of the stepper motor driver board. The “
 Please look at the photos below to see how the parts are fitted together.
 The program for the microcontroller can be found, along with the .stl files for the 3D printing, on the project’s github repository.
 
+[[/images/diaprex_draw2.png]]
+
+[[/images/rotokolor_1.jpg]]
+
+[[/images/rotokolor_2.jpg]]
+
+[[/images/rotokolor_3.jpg]]
+
+[[/images/rotokolor_4.jpg]]
+
+[[/images/rotokolor_5.jpg]]
+
+[[/images/rotokolor_6.jpg]]
+
+[[/images/rotokolor_7.jpg]]
+
+[[/images/rotokolor_8.jpg]]
+
+[[/images/rotokolor_9.jpg]]
+
 ** Use manual
 
 The Rotokolor attachment after conversion has following controls:
+
+[[/images/diaprex_draw3.png]]
 
 The rpm of the stepper is calculated based on two potentiometers:
 [maximum speed from the knob] * [speed % from the slider]
